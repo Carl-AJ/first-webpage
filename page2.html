@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Page2</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header style="background-color:rgb(65, 232, 62)">
+            <h1>Diamond Head Crater</h1>
+            <a href="index.html">Home</a>
+            <a href="aboutUs.html" target = "_blank">About Us</a>
+            <a href="https://www.bing.com/ck/a?!&&p=f15d43c79c44c6cccce1a033bdaeef73cd60af83b3af6861c86e16eb75e2932bJmltdHM9MTc4OTYwMzIwMA&ptn=3&ver=2&hsh=4&fclid=39b5d04d-034f-6420-213a-c61102b465d7&psq=diamond+head+website&u=a1aHR0cHM6Ly9nb3N0YXRlcGFya3MuaGF3YWlpLmdvdi9kaWFtb25kaGVhZC9hYm91dA" target="_blank">Diamond Head Website</a>
+        </header>
+    <Main>
+        <br>
+        <video src="media/video.mp4" width="300px" controls autoplay muted loop id="vid1">
+        </video>
+        <p>Diamond Head, or Lēʻahi, is a 760-foot volcanic tuff cone on Oahu, Hawaii, formed 300,000 years ago during a brief explosive eruption. Ancient Hawaiians named it Lēʻahi ("brow of the tuna") due to its fish-like silhouette and used the landmark as a sacred site for worship. It gained the name "Diamond Head" in the early 1800s when British sailors mistook glittering calcite crystals on its slopes for real diamonds.</p>
+        <br>
+        <h4>Please fill out this survey so we can learn more about you.</h4>
+        <br>
+        <form action="index.php" method="POST" enctype="multipart/form-data">
+            <label for="name"> name:</label>
+            <input type="text" id="name" placeholder="Name"><br>
+               
+
+            <label for="email">email</label>
+            <input type="email" id="email" placeholder="SSquarepants@gmail.com"><br>
+
+            <label for="phone">phone #<label>
+            <input type="tel" id="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br>
+
+            <label for="bday">birthdate</label>
+            <input type="date" id="bday"><br>
+
+            <label for="over18"> Over 18</label>
+            <input type="radio" id="over18" value="over18" name="title"><br>
+            <label for="under18"> Under 18</label>
+            <input type="radio" id="under18" value="under18" name="title"><br>
+            <label for="over50">Over 50</label>
+            <input type="radio" id="over50" value="over50" name="title"><br>
+
+            <label for="Occupation">Occupation</label>
+            <select id="Occupation">
+                <option value="Student">Student</option>
+                <option value="Adult">Adult</option>
+                <option value="Retired">Retired</option>
+            </select><br>
+
+            <label for="comment">comment</label>
+            <textarea id="comment" rows="3" cols="25"></textarea><br>
+            
+
+            <input type="reset"><br>
+            <input type="submit">
+        </form>
+        <br>
+        <a href="index.html" 
+        target="_blank">
+        <button style="font-size:25px; background-color:gray; color:lightblue; border-radius:25px;">Back</button>
+        </a>
+         <div class="pagination">
+        <a href="index.html"><</a>
+        <a href="index.html">1</a>
+        <a href="page2.html" class="active">2</a>
+        <a href="page3.html">3</a>
+        <a href="page3.html">></a>
+    </div>
+    </Main>
+        <footer style="background-color:mediumpurple">
+            <hr>
+            Author:Carl Jurison <br>
+            &copy: Copyright Reserved <br>
+            <small><a href="2831700688@k12.hi.us"> Email Us </a></small>
+        </footer>
+    </body>
+</html>
